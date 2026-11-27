@@ -7,7 +7,7 @@ import time
 NUM_MOTORES = 16
 HEADER = b'\xAA\x55'
 BAUDRATE = 921600
-PUERTO = "COM6"  # <-- Ajusta tu puerto aquí
+PUERTO = "COM11"  # <-- Ajusta tu puerto aquí
 
 # Índices de los motores (Ojos y Párpados)
 M_OJO_IZQ_V = 0
@@ -142,6 +142,42 @@ def main():
             aplicar_mirada(estado_motores, hori=0, parp_sup=60, parp_inf=120)
             enviar_angulos(ser, estado_motores)
             time.sleep(pausa)
+
+            # ── 7. CURIOSO ──
+            print("🤔 Emoción: CURIOSO")
+            # Cejas muy levantadas (180), nariz expandida (180)
+            # Ojos muy abiertos (180), mirando ligeramente hacia arriba (140)
+            aplicar_expresion(estado_motores, ceja_i=180, ceja_d=180, nariz_i=180, nariz_d=180, mej_i=90, mej_d=90, labio=90, mandibula=0)
+            aplicar_mirada(estado_motores, vert=140, parp_sup=180, parp_inf=90)
+            enviar_angulos(ser, estado_motores)
+            time.sleep(pausa)
+
+            # ── 8. PARPADEO RÁPIDO (Transición) ──
+            print("😑 Parpadeando...")
+            centrar_todo(estado_motores)
+            # Cerramos ambos párpados superiores (0 = Cerrado)
+            estado_motores[M_PARP_IZQ_SUP] = 0
+            estado_motores[M_PARP_DER_SUP] = 0
+            enviar_angulos(ser, estado_motores)
+            time.sleep(0.3) 
+
+            # ── 7. CURIOSO ──
+            print("🤔 Emoción: CURIOSO")
+            # Cejas muy levantadas (180), nariz expandida (180)
+            # Ojos muy abiertos (180), mirando ligeramente hacia arriba (140)
+            aplicar_expresion(estado_motores, ceja_i=180, ceja_d=180, nariz_i=180, nariz_d=180, mej_i=90, mej_d=90, labio=90, mandibula=0)
+            aplicar_mirada(estado_motores, vert=140, parp_sup=180, parp_inf=90)
+            enviar_angulos(ser, estado_motores)
+            time.sleep(pausa)
+
+            # ── 8. PARPADEO RÁPIDO (Transición) ──
+            print("😑 Parpadeando...")
+            centrar_todo(estado_motores)
+            # Cerramos ambos párpados superiores (0 = Cerrado)
+            estado_motores[M_PARP_IZQ_SUP] = 0
+            estado_motores[M_PARP_DER_SUP] = 0
+            enviar_angulos(ser, estado_motores)
+            time.sleep(0.3) 
 
             # ── 7. CURIOSO ──
             print("🤔 Emoción: CURIOSO")
