@@ -1,0 +1,10 @@
+  // ── MOTORES DE LA CARA (Centrados en 1500 µs) ──
+  /* 0 */ { 13,   1300/*arriba*/,1500/*centro*/,1700/*abajo */,0,     0 },  // OjoIzqVert (Rango: ± 200 µs)
+  /* 1 */ { 12,   1470/*nariz */,1570/*centro*/,1670/*fuera */,0,     0 },  // OjoIzqHori (Rango: ± 200 µs)
+  /* 2 */ { 14,   1350/*abiert*/,1500/*normal*/,1900/*cerrad*/,0,     0 },  // ParpIzqSup (Rango: ± 250 µs)
+  /* 3 */ { 27,   1300/*cerrad*/,1500/*normal*/,1650/*abiert*/,0,     0 },  // ParpIzqInf (Rango: ± 150 µs) // cuando abre y va a normal queda algo trabado, mejor cerrar mas y luego a normal
+  /* 4 */ { 26,   1300/*abajo */,1500/*centro*/,1700/*arriba*/,0,     0 },  // OjoDerVert (Rango: ± 200 µs) (invertido)
+  /* 5 */ { 25,   1400/*fuera */,1500/*centro*/,1600/*nariz */,0,     0 },  // OjoDerHori (Rango: ± 200 µs)
+  /* 6 */ { 33,   1100/*cerrad*/,1500/*normal*/,1650/*abiert*/,0,     0 },  // ParpDerSup (Rango: ± 250 µs)
+  /* 7 */ { 32,   1350/*abiert*/,1500/*normal*/,1700/*cerrad*/,0,     0 },  // ParpDerInf (Rango: ± 150 µs)
+  
